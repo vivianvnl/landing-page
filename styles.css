@@ -1,0 +1,60 @@
+* {
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, .hero, footer {
+    background-color: #1F2937;
+}
+
+.quote {
+    background-color: #e5e7eb;
+}
+
+.action, button {
+    background-color: #3882f6;
+}
+
+h1, div > h3, p, button {
+    color: #f9faf8;
+}
+
+header > a, .subtext > p {
+    color: #e5e7eb;
+}
+
+h2, em, ul > div > p, .quote > h3 {
+    color: #1F2937;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 900;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+button {
+    font-weight: 900;
+}
+
+p, button {
+    font-size: 18px;
+}
+
+em {
+    font-size: 36px;
+    font-weight: 100;
+}
+
+a {
+    text-decoration: none;
+}
