@@ -139,3 +139,15 @@ button {
     height: 175px;
     margin: auto;
 }
+
+.quote {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 108px 540px;
+}
+
+.quote > h3 {
+    align-self: flex-end;
+    padding-right: 24px;
+}
