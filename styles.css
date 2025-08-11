@@ -1,5 +1,7 @@
 * {
+    box-sizing: border-box;
     font-family: "Roboto", sans-serif;
+    padding: 0;
 }
 
 body {
@@ -35,6 +37,8 @@ h2, em, ul > div > p, .quote > h3 {
 h1 {
     font-size: 48px;
     font-weight: 900;
+    margin: 0;
+    padding: 0;
 }
 
 h2 {
@@ -65,12 +69,42 @@ a {
 
 header {
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-around;
     align-items: center;
 }
 
 .links {
     display: flex;
     gap: 20px;
+}
 
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 48px 0;
+    gap: 60px;
+}
+
+.subtext {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    max-width: 450px;
+    gap: 0px;
+    flex: 1;
+}
+
+.placeholder {
+    background-color: gray;
+    padding: 108px;
+    text-align: center;
+    max-width: 600px;
+    flex: 1;
+}
+
+button {
+    border-style: none;
+    border-radius: 8px;
+    padding: 8px 36px;
 }
