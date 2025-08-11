@@ -103,8 +103,11 @@ header {
     flex: 1;
 }
 
-button {
+.subtext > button {
     border-style: none;
+}
+
+button {
     border-radius: 8px;
     padding: 8px 36px;
 }
@@ -150,4 +153,27 @@ button {
 .quote > h3 {
     align-self: flex-end;
     padding-right: 24px;
+}
+
+.action {
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 108px 384px;
+    padding: 48px;
+}
+
+.action > div > h3, .action > div > p {
+    padding: 0;
+    margin: 6px 0;
+}
+
+.action > button {
+    border: 2px solid #f9faf8;
+}
+
+footer {
+    text-align: center;
+    padding: 24px;
 }
